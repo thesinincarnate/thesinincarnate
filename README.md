@@ -8,7 +8,7 @@ $\color{#f00}{\text{\textit{so that you don't have to do this on your own . . . 
 
 <p align="center">
   <a href="https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU?si=6c43e143d1b441f4">
-    <img src="https://img.shields.io/badge/▶_Now_Playing-and_if_you_dont_love_me_now_you_will_never_love_me_again-800020?style=for-the-badge&logo=spotify&logoColor=white" alt="The Chain" />
+    <img src="https://img.shields.io/badge/▶_Now_Playing-and_if_you_dont_love_me_now_,_you_will_never_love_me_again-800020?style=for-the-badge&logo=spotify&logoColor=white" alt="The Chain" />
   </a>
 </p>
 

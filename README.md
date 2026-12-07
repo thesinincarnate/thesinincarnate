@@ -31,4 +31,5 @@ $\color{#A51C30}{\textsf{\textit{five nights at freddy's, pressure, bad things, 
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Lora&style=italic&size=14&duration=3500&pause=1200&color=A51C30&center=true&vCenter=true&width=340&height=30&lines=cross+your+heart.+hope+to+die.;we+made+each+other.;please+don%27t+forget+me." alt="Ivan Typing SVG" />
-</p>
+</p> <img width="50" height="50" alt="download" src="https://github.com/user-attachments/assets/2c35c037-2cfe-4b5a-8b32-23956d3ce313" />
+

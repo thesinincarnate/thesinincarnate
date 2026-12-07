@@ -6,7 +6,7 @@ $\color{#f00}{\textsf{_so that you don't have to do this on your own . . . !_}}$
 
 <img width="1200" height="400" alt="007n7_banner" src="https://github.com/user-attachments/assets/00d525e2-3483-4243-92b0-60324cc3cd95" />
 
-&nbsp;&nbsp;&nbsp;&nbsp; ౨ৎ    ┆  @   —   $\color{#f00}{\textsf{_Vin_}}$ . tsi   !  ✩
+&nbsp;&nbsp;&nbsp;&nbsp; ౨ৎ    ┆  @   —  @ — $\color{#f00}{\textsf{Vin}}$ . tsi ! ✩
 &nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;☆   15  ⸝⸝⸝  system  .   :
  
@@ -22,4 +22,5 @@ $\color{#f00}{\textsf{_so that you don't have to do this on your own . . . !_}}$
 _what are my main interests?_
 
 
-$\color{#800020}{\textsf{_five nights at freddy's, pressure, bad things, undertale, deltarune, poppy playtime 3, IT(2017), dead cells, a hat in time...and more! ask!_}}$
+$\color{#A51C30}{\textsf{\textit{five nights at freddy's, pressure, bad things, undertale, deltarune, poppy playtime 3, IT(2017), dead cells, a hat in time...and more! ask!}}}$
+

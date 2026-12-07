@@ -37,5 +37,6 @@ $\color{#A51C30}{\textsf{\textit{five nights at freddy's, pressure, bad things, 
 
 _fictionkins dbls dni:_
 
-$\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\textit{c00lkidd(hacker)}}}$, $\color{#FF758F}{\text{\textit{Bob Velseb(spooky month)}}}$, $\color{#2B59C3}{\text{\textit{Ivan(bad things)}}}$, $\color{#FF99C8}{\text{\textit{Sayori(DDLC)}}}$, $\color{#A47148}{\text{\textit{Ticci Toby(IRL, creepypasta)}}}$, $\color{#9B111E}{\text{\textit{NauseAxe\_404(Monster x Mediator!)}}}$, $\color{#9E9E9E}{\text{\textit{Slasher(forsaken)}}}$, $\color{#2E6F95}{\text{\textit{Guest 1337(forsaken+TLG)}}}$
+$\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\textit{c00lkidd(hacker)}}}$, $\color{#FF758F}{\text{\textit{Bob Velseb(spooky month)}}}$, $\color{#2B59C3}{\text{\textit{Ivan(bad things)}}}$, $\color{#FF99C8}{\text{\textit{Sayori(DDLC)}}}$, $\color{#A47148}{\text{\textit{Ticci Toby(IRL, creepypasta)}}}$, $\color{#9B111E}{\text{\textit{NauseAxe\char95 404(Monster x Mediator!)}}}$, $\color{#9E9E9E}{\text{\textit{Slasher(forsaken)}}}$, $\color{#2E6F95}{\text{\textit{Guest 1337(forsaken+TLG)}}}$
+
 

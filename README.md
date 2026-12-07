@@ -14,5 +14,5 @@ $\Large\color{#f00}{\textsf{we block freely.}}$
       
 
 <p align="center">
-  <img src="(https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=FF0033&center=true&vCenter=true&width=450&lines=c00lgui+v2.2+injected...;access+granted%3A+007n7;hacking+complete." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=FF0033&center=true&vCenter=true&width=450&lines=c00lgui+v2.2+injected...;access+granted%3A+007n7;hacking+complete." alt="Typing SVG" />
 </p>

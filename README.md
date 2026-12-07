@@ -7,10 +7,11 @@ $\color{#f00}{\text{\textit{so that you don't have to do this on your own . . . 
 𓎢𓎠𓎟𓎠𓎡
 
 <p align="center">
-  <a href="https://spotify.com">
-    <img src="https://kittinanx.com" alt="Spotify Now Playing" />
+  <a href="https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU?si=6c43e143d1b441f4">
+    <img src="https://shields.io▶_Now_Playing-and_if_you_dont_love_me_now_you_will_never_love_me_again-800020?style=for-the-badge&logo=spotify&logoColor=white" alt="Theme Song" />
   </a>
 </p>
+
 
 ‿‿‿‿
 

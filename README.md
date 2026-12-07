@@ -21,8 +21,13 @@ $\color{#f00}{\text{\textit{so that you don't have to do this on your own . . . 
 &nbsp;&nbsp;&nbsp;&nbsp; ౨ৎ    ┆  @   —  @ — $\color{#f00}{\textsf{Vin}}$ . tsi ! ✩
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;☆   15  ⸝⸝⸝  system  .   :
- 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;☆   15  ⸝⸝⸝  system  .   :  
+
+
+ <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=thesinincarnate&label=%F0%9F%AA%93&base=25748&color=800020&style=for-the-badge" alt="Profile Views Counter" />
+</p>
+
       
 
 <p align="center">
@@ -57,3 +62,8 @@ $\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\text
 $\color{#FFB3C6}{\text{\textit{yumeships}}}$ $\color{#FF1493}{\text{\textit{(hypersharing):}}}$
 
 $\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\textit{voidsharing}}}$ $\!\color{#FF1744}{\text{\textit{)}}}$, $\color{#1E88E5}{\text{\textit{Sebastian Solace(pressure)}}}$, $\color{#00ACC1}{\text{\textit{Gabriel(Ultrakill)}}}$, $\color{#7B2CBF}{\text{\textit{Noli(forsaken)}}}$, $\color{#7F8C8D}{\text{\textit{WPNZ(smg4)}}}$, $\color{#FFD700}{\text{\textit{Mafioso(Frozen Soul)}}}$, $\color{#FF8C00}{\text{\textit{Elliot(WAAPP)}}}$
+
+
+<p align="center">
+  <img src="[https://readme-typing-svg.demolab.com/?font=Hachi+Maru+Pop&size=18&duration=3000&pause=1200&color=FF6B6B&center=true&vCenter=true&width=300&height=35&lines=shifts+over" alt="Shifts Over Typing SVG" />
+</p>

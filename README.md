@@ -1,7 +1,9 @@
 
-$\color{#f00}{\textsf{_and i can give you back the things you had.._ }}$
+$\color{#f00}{\text{\textit{and i can give you back the things you had..}}}$
 
-$\color{#f00}{\textsf{_so that you don't have to do this on your own . . . !_}}$
+
+$\color{#f00}{\text{\textit{so that you don't have to do this on your own . . . !}}}$
+
 
 
 <img width="1200" height="400" alt="007n7_banner" src="https://github.com/user-attachments/assets/00d525e2-3483-4243-92b0-60324cc3cd95" />

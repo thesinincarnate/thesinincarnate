@@ -17,5 +17,7 @@ $\color{#f00}{\textsf{_so that you don't have to do this on your own . . . !_}}$
 </p>
 
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+&nbsp;
 _what are my main interests?_
+&nbsp;
 $\color{#800020}{\textsf{_five nights at freddy's, pressure, bad things, undertale, deltarune, poppy playtime 3, IT(2017), dead cells, a hat in time...and more! ask!_}}$

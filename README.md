@@ -49,7 +49,6 @@ _fictionkins dbls dni:_
 $\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\textit{c00lkidd(hacker)}}}$, $\color{#FF758F}{\text{\textit{Bob Velseb(spooky month)}}}$, $\color{#2B59C3}{\text{\textit{Ivan(bad things)}}}$, $\color{#FF99C8}{\text{\textit{Sayori(DDLC)}}}$, $\color{#A47148}{\text{\textit{Ticci Toby(IRL, creepypasta)}}}$, $\color{#9B111E}{\text{\textit{NauseAxe\char95 404(Monster x Mediator!)}}}$, $\color{#9E9E9E}{\text{\textit{Slasher(forsaken)}}}$, $\color{#2E6F95}{\text{\textit{Guest 1337(forsaken+TLG)}}}$
 
 <p align="center">
-  <img src="[https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=18&duration=3500&pause=1200&color=4FD1C5&center=true&vCenter=true&width=460&height=35&lines=Machine%2C+turn+back+now.;BEHOLD%21+THE+POWER+OF+AN+ANGEL%21;May+your+woes+be+many..." alt="Gabriel Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=19&duration=3500&pause=1200&color=4FD1C5&center=true&vCenter=true&width=480&height=38&lines=Machine%2C+turn+back+now.;BEHOLD%21+THE+POWER+OF+AN+ANGEL%21;May+your+woes+be+many..." alt="Gabriel Typing SVG" />
 </p>
-
 

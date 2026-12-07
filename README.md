@@ -4,6 +4,15 @@ $\color{#f00}{\text{\textit{and i can give you back the things you had..}}}$
 
 $\color{#f00}{\text{\textit{so that you don't have to do this on your own . . . !}}}$
 
+𓎢𓎠𓎟𓎠𓎡
+
+<p align="center">
+  <a href="https://spotify.com">
+    <img src="https://kittinanx.com" alt="Spotify Now Playing" />
+  </a>
+</p>
+
+‿‿‿‿
 
 
 <img width="1200" height="400" alt="007n7_banner" src="https://github.com/user-attachments/assets/00d525e2-3483-4243-92b0-60324cc3cd95" />
@@ -38,5 +47,9 @@ $\color{#A51C30}{\textsf{\textit{five nights at freddy's, pressure, bad things, 
 _fictionkins dbls dni:_
 
 $\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\textit{c00lkidd(hacker)}}}$, $\color{#FF758F}{\text{\textit{Bob Velseb(spooky month)}}}$, $\color{#2B59C3}{\text{\textit{Ivan(bad things)}}}$, $\color{#FF99C8}{\text{\textit{Sayori(DDLC)}}}$, $\color{#A47148}{\text{\textit{Ticci Toby(IRL, creepypasta)}}}$, $\color{#9B111E}{\text{\textit{NauseAxe\char95 404(Monster x Mediator!)}}}$, $\color{#9E9E9E}{\text{\textit{Slasher(forsaken)}}}$, $\color{#2E6F95}{\text{\textit{Guest 1337(forsaken+TLG)}}}$
+
+<p align="center">
+  <img src="[https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=18&duration=3500&pause=1200&color=4FD1C5&center=true&vCenter=true&width=460&height=35&lines=Machine%2C+turn+back+now.;BEHOLD%21+THE+POWER+OF+AN+ANGEL%21;May+your+woes+be+many..." alt="Gabriel Typing SVG" />
+</p>
 
 

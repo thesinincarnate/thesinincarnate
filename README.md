@@ -6,7 +6,7 @@ $\color{#f00}{\textsf{by the way. . . }}$
 $\Large\color{#f00}{\textsf{we block freely.}}$
 
 
-<img width="500" height="500" alt="007n7_banner" src="https://github.com/user-attachments/assets/00d525e2-3483-4243-92b0-60324cc3cd95" />
+<img width="1200" height="400" alt="007n7_banner" src="https://github.com/user-attachments/assets/00d525e2-3483-4243-92b0-60324cc3cd95" />
 
  ౨ৎ    ┆  @   —   vin . tsi   !  ✩
                      ☆   15  ⸝⸝⸝  system  .   :

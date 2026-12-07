@@ -54,3 +54,6 @@ $\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\text
   <img src="https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=19&duration=3500&pause=1200&color=4FD1C5&center=true&vCenter=true&width=480&height=38&lines=Machine%2C+turn+back+now.;BEHOLD%21+THE+POWER+OF+AN+ANGEL%21;May+your+woes+be+many..." alt="Gabriel Typing SVG" />
 </p>
 
+$\color{#FFB3C6}{\text{\textit{yumeships}}}$ $\color{#FF1493}{\text{\textit{(hypersharing):}}}$
+
+$\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\textit{voidsharing}}}$$\color{#FF1744}{\text{\textit{)}}}$, $\color{#1E88E5}{\text{\textit{Sebastian Solace(pressure)}}}$, $\color{#00ACC1}{\text{\textit{Gabriel(Ultrakill)}}}$, $\color{#7B2CBF}{\text{\textit{Noli(forsaken)}}}$, $\color{#7F8C8D}{\text{\textit{WPNZ(smg4)}}}$, $\color{#FFD700}{\text{\textit{Mafioso(Frozen Soul)}}}$, $\color{#FF8C00}{\text{\textit{Elliot(WAAPP)}}}$

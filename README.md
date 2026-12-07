@@ -65,5 +65,5 @@ $\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\text
 
 
 <p align="center">
-  <img src="[https://readme-typing-svg.demolab.com/?font=Hachi+Maru+Pop&size=18&duration=3000&pause=1200&color=FF6B6B&center=true&vCenter=true&width=300&height=35&lines=shifts+over" alt="Shifts Over Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Hachi+Maru+Pop&size=18&duration=3000&pause=1200&color=FF6B6B&center=true&vCenter=true&width=300&height=35&lines=shifts+over" alt="Shifts Over Typing SVG" />
 </p>

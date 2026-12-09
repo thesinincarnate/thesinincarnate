@@ -67,3 +67,7 @@ $\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\text
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Hachi+Maru+Pop&size=18&duration=3000&pause=1200&color=FF6B6B&center=true&vCenter=true&width=300&height=35&lines=shifts+over" alt="Shifts Over Typing SVG" />
 </p>
+
+\-\-\-\-\-\-\-OTHER THINGIES!\-\-\-\-\-\-\
+
+[![someaubergine's Discord status](https://dsc-readme.tsuni.dev/api/user/1043190934533320736?pronouns=he%2Fthey%2Fit&theme=custom&colorB1=FFFFFF&colorB2=A6A6A6&colorB3=9E7B7B&colorT1=704242&colorT2=804242&width=512&font=sakura&effect=pop&nameColor1=ec4899)](https://github.com/the-snesler/discord-github-preview)

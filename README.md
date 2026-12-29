@@ -34,7 +34,7 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 
       
 
-&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=435&lines=I+pity+you%2C+%3A%28;+Love+is+not+part+of+your+programming...;You+are+missing+something+good!+%3C%3A%5B)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=435&lines=I+pity+you...;Love+is+not+apart+of+your+program;You+are+missing+out+on+something+very+good!)](https://git.io/typing-svg)
 
 ✿ ‧₊˚ ꒰ ᧔ෆ᧓ ꒱ ˚₊‧ ✿
 

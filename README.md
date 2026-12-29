@@ -18,7 +18,7 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 &nbsp;&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=435&lines=If+they+try+their+best%2C;and+never+give+up+on+their+wishes%2C;they+always+have+a+reason+to+be+happy!)](https://git.io/typing-svg)
 
 
-<img width="1200" height="200" alt="amy rose banner" src="https://github.com/user-attachments/assets/e4446dc9-9d9b-48cd-97be-b2a65e9fc0a5" />
+<img width="1200" height="400" alt="amy rose banner" src="https://github.com/user-attachments/assets/e4446dc9-9d9b-48cd-97be-b2a65e9fc0a5" />
 
 
 &nbsp;&nbsp;&nbsp;&nbsp; ౨ৎ    ┆  @   —  @ — $\color{#FF1493}{\textsf{Vin}}$ . tsi ! ✩

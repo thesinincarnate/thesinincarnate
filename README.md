@@ -15,7 +15,7 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 ‿‿‿‿
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=200&lines=If+they+try+their+best%2C;and+never+give+up+on+their+wishes%2C;they+always+have+a+reason+to+be+happy!)](https://git.io/typing-svg)
+&nbsp;&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&size=15&duration=4000&pause=500&color=FFB6C1&width=435&lines=If+they+try+their+best;and+never+give+up+on+their+wishes;they'll+always+be+happy!)](https://git.io/typing-svg)
 
 
 <img width="1200" height="400" alt="amy rose banner" src="https://github.com/user-attachments/assets/e4446dc9-9d9b-48cd-97be-b2a65e9fc0a5" />
@@ -34,7 +34,7 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 
       
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=200&lines=I+pity+you...;Love+is+not+apart+of+your+program;You+are+missing+out+on+something+very+good!)](https://git.io/typing-svg)
+&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&size=15&duration=4000&pause=500&color=FFB6C1&width=435&lines=I+pity+you...;Love+is+not+apart+of+your+program;You+are+missing+out+on+something+very+good!)](https://git.io/typing-svg)
 
 ✿ ‧₊˚ ꒰ ᧔ෆ᧓ ꒱ ˚₊‧ ✿
 
@@ -47,7 +47,7 @@ $\color{#FF69B4}{\textsf{\textit{five nights at freddy's, pressure, bad things, 
 
 🌹•┈๑⋅⋯ ⋯⋅๑┈•🌹
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&pause=1000&color=FFB6C1&width=200&lines=Have+no+fear!+%5E_%5E;My+piko-piko+hammer+is+ready!;Leave+my+friends+alone+%3A%28;I+won't+give+up.+Not+now%2C+not+ever!;There's+nothing+wrong+with+a+little+passion!%22)](https://git.io/typing-svg) 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&size=15&duration=4000&pause=500&color=FFB6C1&width=435&lines=My+piko-piko+hammer+is+ready!;I+won't+give+up!;Not+now%2C+not+ever!;Leave+my+friends+alone!+;There's+nothing+wrong+with+a+little+passion!)](https://git.io/typing-svg)
 
 ♡ 𓄧 ꒷꒦ 🔨
 

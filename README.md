@@ -26,9 +26,11 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;☆   minor  ⸝⸝⸝  pls color my tree! it'd mean a lot <3  , , ,   :  
 
 
- <p align="center">
-  <img src="https://komarev.com" alt="Profile Views Counter" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=thesinincarnate&label=%F0%9F%8C%B9&base=25748&color=FF69B4&style=for-the-badge" alt="Profile Views Counter" />
 </p>
+?
+
 
       
 

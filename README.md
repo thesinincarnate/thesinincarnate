@@ -45,9 +45,7 @@ $\color{#FF69B4}{\textsf{\textit{five nights at freddy's, pressure, bad things, 
 
 🌹•┈๑⋅⋯ ⋯⋅๑┈•🌹
 
-<p align="center">
-  <img src="https://demolab.com." alt="Ivan Typing SVG" /> 
-</p> 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&pause=1000&color=FFB6C1&width=435&lines=Have+no+fear!+%5E_%5E;My+piko-piko+hammer+is+ready!;Leave+my+friends+alone+%3A%28;I+won't+give+up.+Not+now%2C+not+ever!;There's+nothing+wrong+with+a+little+passion!%22)](https://git.io/typing-svg) 
 
 ♡ 𓄧 ꒷꒦ 🔨
 

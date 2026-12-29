@@ -1,14 +1,13 @@
+$\color{#FF69B4}{\text{\textit{and i can give you back the things you had..}}}$
 
-$\color{#f00}{\text{\textit{and i can give you back the things you had..}}}$
 
+$\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . . . !}}}$
 
-$\color{#f00}{\text{\textit{so that you don't have to do this on your own . . . !}}}$
-
-𓎢𓎠𓎟𓎠𓎡
+♡ ‧₊˚ ┊ 🌹 ┊ ˚₊‧ ♡
 
 <p align="center">
   <a href="https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU?si=6c43e143d1b441f4">
-    <img src="https://img.shields.io/badge/▶_Now_Playing-and_if_you_dont_love_me_now_,_you_will_never_love_me_again-800020?style=for-the-badge&logo=spotify&logoColor=white" alt="The Chain" />
+    <img src="https://img.shields.io/badge/▶_Now_Playing-and_if_you_dont_love_me_now_,_you_will_never_love_me_again-FF1493?style=for-the-badge&logo=spotify&logoColor=white" alt="The Chain" />
   </a>
 </p>
 
@@ -16,40 +15,41 @@ $\color{#f00}{\text{\textit{so that you don't have to do this on your own . . . 
 ‿‿‿‿
 
 
+<!-- Swap the src below with an Amy Rose banner if you want to replace the 007n7 one! -->
 <img width="1200" height="400" alt="007n7_banner" src="https://github.com/user-attachments/assets/00d525e2-3483-4243-92b0-60324cc3cd95" />
 
-&nbsp;&nbsp;&nbsp;&nbsp; ౨ৎ    ┆  @   —  @ — $\color{#f00}{\textsf{Vin}}$ . tsi ! ✩
+&nbsp;&nbsp;&nbsp;&nbsp; ౨ৎ    ┆  @   —  @ — $\color{#FF1493}{\textsf{Vin}}$ . tsi ! ✩
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;☆   minor  ⸝⸝⸝  pls color my tree! it'd mean a lot <3  , , ,   :  
 
 
  <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=thesinincarnate&label=%F0%9F%AA%93&base=25748&color=800020&style=for-the-badge" alt="Profile Views Counter" />
+  <img src="https://komarev.com" alt="Profile Views Counter" />
 </p>
 
       
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=FF0033&center=true&vCenter=true&width=450&lines=c00lgui+v2.2+injected...;access+granted%3A+007n7;hacking+complete." alt="Typing SVG" />
+  <img src="https://demolab.com." alt="Typing SVG" />
 </p>
 
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+✿ ‧₊˚ ꒰ ᧔ෆ᧓ ꒱ ˚₊‧ ✿
 
 
 _what are my main interests?_
 
 
-$\color{#A51C30}{\textsf{\textit{five nights at freddy's, pressure, bad things, undertale, deltarune, poppy playtime 3, IT(2017), dead cells, a hat in time...and more! ask!}}}$
+$\color{#FF69B4}{\textsf{\textit{five nights at freddy's, pressure, bad things, undertale, deltarune, poppy playtime 3, IT(2017), dead cells, a hat in time...and more! ask!}}}$
 
 
-✦•┈๑⋅⋯ ⋯⋅๑┈•✦
+🌹•┈๑⋅⋯ ⋯⋅๑┈•🌹
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Lora&style=italic&size=14&duration=3500&pause=1200&color=A51C30&center=true&vCenter=true&width=340&height=30&lines=cross+your+heart.+hope+to+die.;we+made+each+other.;please+don%27t+forget+me." alt="Ivan Typing SVG" /> 
+  <img src="https://demolab.com." alt="Ivan Typing SVG" /> 
 </p> 
 
-✃𓄧꒷꒦
+♡ 𓄧 ꒷꒦ 🔨
 
 _fictionkins dbls dni:_
 
@@ -65,12 +65,12 @@ $\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\text
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Hachi+Maru+Pop&size=18&duration=3000&pause=1200&color=FF6B6B&center=true&vCenter=true&width=300&height=35&lines=shifts+over" alt="Shifts Over Typing SVG" />
+  <img src="https://demolab.com" alt="Shifts Over Typing SVG" />
 </p>
 
-\-\-\-\-\-\-\-OTHER THINGIES!\-\-\-\-\-\-
+♡ ‧₊˚ ┊ OTHER THINGIES! ┊ ˚₊‧ ♡
 
-[![someaubergine's Discord status](https://dsc-readme.tsuni.dev/api/user/1043190934533320736?pronouns=he%2Fthey%2Fit&theme=custom&colorB1=FFFFFF&colorB2=A6A6A6&colorB3=9E7B7B&colorT1=704242&colorT2=804242&width=512&font=sakura&effect=pop&nameColor1=ec4899)](https://github.com/the-snesler/discord-github-preview)
+[![someaubergine's Discord status](https://tsuni.dev)](https://github.com/the-snesler/discord-github-preview)
 
 
    THAT DNI LIST

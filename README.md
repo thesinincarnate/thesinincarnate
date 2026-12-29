@@ -66,10 +66,9 @@ $\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\text
 
 ♡ ‧₊˚ ┊ OTHER THINGIES! ┊ ˚₊‧ ♡
 
-[![someaubergine's Discord status](https://tsuni.dev)](https://github.com/the-snesler/discord-github-preview)
+[![someaubergine's Discord status](https://dsc-readme.tsuni.dev/api/user/1043190934533320736?pronouns=she++%2F++her%21&theme=dracula&width=512&font=sakura&effect=gradient&nameColor1=ec4899)](https://github.com/the-snesler/discord-github-preview)
 
-
-   THAT DNI LIST
+  &nbsp;&nbsp;&nbsp;DNI LIST
    https://docs.google.com/document/d/1Cs8-IX-6ohx3IVcRO-WFKdeUSJemLjhlXaJSClnBi5U/edit?usp=sharing
 
    ^ THIS ALSO INVOLVES THE DRAMA YOU MAY OR MAY NOT HAVE HEARD ABOUT US. PLEASE READ THE SECOND TAB IF THAT IS WHAT YOU ARE AFTER

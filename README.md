@@ -15,7 +15,9 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 ‿‿‿‿
 
 
-<!-- Swap the src below with an Amy Rose banner if you want to replace the 007n7 one! -->
+&nbsp;&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=435&lines=If+they+try+their+best%2C;and+never+give+up+on+their+wishes%2C;they+always+have+a+reason+to+be+happy!)](https://git.io/typing-svg)
+
+
 <img width="1200" height="400" alt="007n7_banner" src="https://github.com/user-attachments/assets/00d525e2-3483-4243-92b0-60324cc3cd95" />
 
 &nbsp;&nbsp;&nbsp;&nbsp; ౨ৎ    ┆  @   —  @ — $\color{#FF1493}{\textsf{Vin}}$ . tsi ! ✩
@@ -30,9 +32,7 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 
       
 
-<p align="center">
-  <img src="https://demolab.com." alt="Typing SVG" />
-</p>
+&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=435&lines=I+pity+you%2C+%3A%28;+Love+is+not+part+of+your+programming...;You+are+missing+something+good!+%3C%3A%5B)](https://git.io/typing-svg)
 
 ✿ ‧₊˚ ꒰ ᧔ෆ᧓ ꒱ ˚₊‧ ✿
 
@@ -53,18 +53,14 @@ _fictionkins dbls dni:_
 
 $\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\textit{c00lkidd(hacker)}}}$, $\color{#FF758F}{\text{\textit{Bob Velseb(spooky month)}}}$, $\color{#2B59C3}{\text{\textit{Ivan(bad things)}}}$, $\color{#FF99C8}{\text{\textit{Sayori(DDLC)}}}$, $\color{#A47148}{\text{\textit{Ticci Toby(IRL, creepypasta)}}}$, $\color{#9B111E}{\text{\textit{NauseAxe\char95 404(Monster x Mediator!)}}}$, $\color{#9E9E9E}{\text{\textit{Slasher(forsaken)}}}$, $\color{#2E6F95}{\text{\textit{Guest 1337(forsaken+TLG)}}}$
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=19&duration=3500&pause=1200&color=4FD1C5&center=true&vCenter=true&width=480&height=38&lines=Machine%2C+turn+back+now.;BEHOLD%21+THE+POWER+OF+AN+ANGEL%21;May+your+woes+be+many..." alt="Gabriel Typing SVG" />
-</p>
+&nbsp;&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=435&lines=The+fates+gave+me+one+gift!;+I+hammer--.+.+.+.;+I+hammer+very+well)](https://git.io/typing-svg)
 
 $\color{#FFB3C6}{\text{\textit{yumeships}}}$ $\color{#FF1493}{\text{\textit{(hypersharing):}}}$
 
 $\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\textit{voidsharing}}}$ $\!\color{#FF1744}{\text{\textit{)}}}$, $\color{#1E88E5}{\text{\textit{Sebastian Solace(pressure)}}}$, $\color{#00ACC1}{\text{\textit{Gabriel(Ultrakill)}}}$, $\color{#7B2CBF}{\text{\textit{Noli(forsaken)}}}$, $\color{#7F8C8D}{\text{\textit{WPNZ(smg4)}}}$, $\color{#FFD700}{\text{\textit{Mafioso(Frozen Soul)}}}$, $\color{#FF8C00}{\text{\textit{Elliot(WAAPP)}}}$
 
 
-<p align="center">
-  <img src="https://demolab.com" alt="Shifts Over Typing SVG" />
-</p>
+
 
 ♡ ‧₊˚ ┊ OTHER THINGIES! ┊ ˚₊‧ ♡
 

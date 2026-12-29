@@ -51,18 +51,6 @@ $\color{#FF69B4}{\textsf{\textit{five nights at freddy's, pressure, bad things, 
 
 ♡ 𓄧 ꒷꒦ 🔨
 
-_fictionkins dbls dni:_
-
-$\color{#D90429}{\text{\textit{007n7(forsaken)}}}$, $\color{#FF1E1E}{\text{\textit{c00lkidd(hacker)}}}$, $\color{#FF758F}{\text{\textit{Bob Velseb(spooky month)}}}$, $\color{#2B59C3}{\text{\textit{Ivan(bad things)}}}$, $\color{#FF99C8}{\text{\textit{Sayori(DDLC)}}}$, $\color{#A47148}{\text{\textit{Ticci Toby(IRL, creepypasta)}}}$, $\color{#9B111E}{\text{\textit{NauseAxe\char95 404(Monster x Mediator!)}}}$, $\color{#9E9E9E}{\text{\textit{Slasher(forsaken)}}}$, $\color{#2E6F95}{\text{\textit{Guest 1337(forsaken+TLG)}}}$
-
-&nbsp;&nbsp;&nbsp;&nbsp;[![Typing SVG](https://readme-typing-svg.demolab.com?font=Hachi+Maru+Pop&duration=4000&pause=500&color=FFB6C1&width=435&lines=The+fates+gave+me+one+gift!;+I+hammer--.+.+.+.;+I+hammer+very+well)](https://git.io/typing-svg)
-
-$\color{#FFB3C6}{\text{\textit{yumeships}}}$ $\color{#FF1493}{\text{\textit{(hypersharing):}}}$
-
-$\color{#FF1744}{\text{\textit{Pennywise(IT2017}}}$ $\color{#9D4EDD}{\text{\textit{voidsharing}}}$ $\!\color{#FF1744}{\text{\textit{)}}}$, $\color{#1E88E5}{\text{\textit{Sebastian Solace(pressure)}}}$, $\color{#00ACC1}{\text{\textit{Gabriel(Ultrakill)}}}$, $\color{#7B2CBF}{\text{\textit{Noli(forsaken)}}}$, $\color{#7F8C8D}{\text{\textit{WPNZ(smg4)}}}$, $\color{#FFD700}{\text{\textit{Mafioso(Frozen Soul)}}}$, $\color{#FF8C00}{\text{\textit{Elliot(WAAPP)}}}$
-
-
-
 
 ♡ ‧₊˚ ┊ OTHER THINGIES! ┊ ˚₊‧ ♡
 

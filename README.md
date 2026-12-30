@@ -39,7 +39,7 @@ $\color{#FF1493}{\text{\textit{so that you don't have to do this on your own . .
 ✿ ‧₊˚ ꒰ ᧔ෆ᧓ ꒱ ˚₊‧ ✿
 
 
-_what are my main interests?_
+_what are our main interests?_
 
 
 $\color{#FF69B4}{\textsf{\textit{five nights at freddy's, pressure, bad things, undertale, deltarune, poppy playtime 3, IT(2017), dead cells, a hat in time...and more! ask!}}}$
